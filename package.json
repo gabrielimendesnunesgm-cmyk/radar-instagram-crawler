@@ -1,0 +1,25 @@
+{
+  "name": "radar-instagram-crawler",
+  "version": "1.0.0",
+  "description": "Robô em Playwright para acessar perfis públicos do Instagram e extrair as publicações mais recentes (protótipo, sem IA, sem API oficial).",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "instagram",
+    "scraper",
+    "radar-esportivo"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}
